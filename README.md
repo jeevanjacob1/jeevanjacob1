@@ -1,3 +1,35 @@
+ <div align="center">
+
+<a href="https://github.com/jeevanjacob1">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=JEEVAN%20A%20JACOB&fontSize=58&fontColor=ffffff&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENGINEER&descSize=16&descAlignY=65&color=0:09090b,50:172554,100:0e7490&stroke=38bdf8&strokeWidth=1" width="100%" alt="Jeevan A Jacob — Developer Profile Banner" />
+</a>
+
+### Building intelligent systems. Engineering meaningful experiences.
+
+<p>
+  <a href="https://github.com/jeevanjacob1">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://linkedin.com/in/jeevanjacob1234">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:jeevanjacob218@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+  </a>
+  <a href="https://instagram.com/_jeev.z">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram"/>
+  </a>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Development+%E2%80%A2+AI%2FML;Engineering+AI-Powered+Applications;Exploring+LLMs%2C+Agents+%26+MCP;From+Concept+to+Working+Products" alt="Developer Focus"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=jeevanjacob1&style=flat-square&color=0e7490&label=PROFILE+VISITORS" alt="Profile Visitors"/>
+
+</div>
+
+---
 <!-- ========================================================= -->
 <!--        PREMIUM TERMINAL / DEVELOPER HERO BANNER           -->
 <!-- ========================================================= -->
@@ -172,28 +204,18 @@ A personal developer portfolio spotlighting software engineering projects, techn
 <!--                  GITHUB ANALYTICS                         -->
 <!-- ========================================================= -->
 
-## 📊 GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/jeevanjacob1">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=jeevanjacob1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Jeevan's GitHub Stats" />
-</a>
-<a href="https://github.com/jeevanjacob1">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanjacob1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</a>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jeevanjacob1&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/jeevanjacob1)
 
-<br><br>
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jeevanjacob1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/jeevanjacob1)
 
-<img src="https://streak-stats.demolab.com?user=jeevanjacob1&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jeevanjacob1&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Activity Graph" />
+[![GitHub Streak](https://streak-stats.demolab.com?user=jeevanjacob1&theme=tokyonight&hide_border=true)](https://github.com/jeevanjacob1)
 
 </div>
 
----
 
 <!-- ========================================================= -->
 <!--               GITHUB CONTRIBUTION SNAKE                   -->
